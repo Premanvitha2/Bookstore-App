@@ -1,0 +1,18 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# IDEs and user settings
+.vscode/
+.idea/
+
+# OS & OneDrive artifacts
+*.lnk
+*.tmp
+desktop.ini
+Thumbs.db
+~$*
+
+# Logs
+*.log
